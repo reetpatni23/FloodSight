@@ -1,0 +1,5 @@
+scenario,rain_mm_h,duration_min,blockage_pct,capacity_x,max_depth_m,affected_area_ha,peak_stored_m3,final_stored_m3,drained_m3,drainage_effectiveness_pct,mass_error_m3,dry_route_time_min,dry_route_max_depth_m,flood_route_time_min,flood_route_max_depth_m
+Normal rain,25,60,10,1.0,0.525,3.2,8093.817,7192.637,4416.463,38.043,0.0,2.922,0.133,2.767,0.02
+Heavy rain,80,60,10,1.0,1.004,9.6,30719.765,28414.96,8734.16,23.511,0.0,3.509,0.359,3.385,0.263
+Heavy rain + blocked drains,80,60,60,1.0,1.046,10.48,33611.687,32319.679,4829.441,13.0,0.0,3.698,0.405,3.492,0.289
+Heavy rain + improved drainage,80,60,10,2.0,0.954,8.76,27710.335,24090.206,13058.914,35.153,0.0,3.367,0.334,3.292,0.231

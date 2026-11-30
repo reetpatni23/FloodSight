@@ -1,0 +1,9 @@
+{
+  "data_type": "SYNTHETIC (procedurally generated, not real survey data)",
+  "seed": 42,
+  "grid_size": 40,
+  "cell_size_m": 20.0,
+  "elevation_unit": "m",
+  "drain_capacity_unit": "m3/h per drain cell",
+  "note": "Prototype scenario data; not calibrated to any real city."
+}
